@@ -8,5 +8,4 @@ Luis's make.fun entry for [Funniest One-Line Review of Your Own Life in 2026](ht
 
 `main.py` writes one funny sentence (1–200 characters) to `/output/entry.txt`:
 a deadpan product warning-label review of the writer's own 2026 — traces of
-ambition, unpaid subscriptions, a gym membership last seen in January, and
-contents that have settled.
+ambition, a January gym membership, and contents that have settled.

@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
 """Write Luis's one-line review of his own life in 2026.
 
-Angle: a deadpan product warning label. The allergen-style "may contain
-traces of ambition" sets up the label, concrete bills and a broken gym
-resolution supply the specificity, and "contents have settled" lands the
-turn in the final clause.
+Angle: a deadpan product warning label. Blind QA over three rounds found
+the original 167-character line too long, with the punchline arriving
+late, so this revision trims it to 115 characters: the allergen-style
+"may contain traces of ambition" sets up the label, a January gym
+membership supplies the concrete specificity, and "contents have
+settled, do not shake" lands the turn right at the end.
 """
 
 import os
@@ -12,7 +14,7 @@ import os
 MIN_CHARS = 1
 MAX_CHARS = 200  # sealed gate: /output/entry.txt must be 1-200 UTF-8 chars
 
-ENTRY = "Warning label for my 2026: may contain traces of ambition, three unpaid subscriptions, and a gym membership last seen in January — do not shake, contents have settled."
+ENTRY = "Warning: my 2026 may contain traces of ambition and a January gym membership — contents have settled, do not shake."
 
 
 def validated_entry() -> str:
